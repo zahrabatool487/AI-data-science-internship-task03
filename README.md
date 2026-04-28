@@ -1,6 +1,6 @@
-# AI-data-science-internship-task03
+# Predicting Insurance Claim Amounts Project
 
-## Task 3: Predicting Insurance Claim Amounts
+## Predicting Insurance Claim Amounts
 
 ## Project Overview
 Developed a predictive system to estimate medical insurance claim amounts using Linear Regression, achieving 78.3% accuracy in explaining cost variations.  
